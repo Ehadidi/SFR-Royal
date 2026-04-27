@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Beiruti:wght@300;400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap');
+@import url('https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.5.0/remixicon.min.css');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --primary: #2D648B;
+    --text-primary: #0C1A26;
+    --text-secondary: #868C96;
+    --border: #E5E7EB;
+    --light-bg: #ECF3F9;
+  }
+}
+
+@layer base {
+  html, body {
+    font-family: 'Beiruti', sans-serif;
+  }
+}
+
+@layer utilities {
+  .font-beiruti {
+    font-family: 'Beiruti', sans-serif;
+  }
+  
+  .font-ibm-plex {
+    font-family: 'IBM Plex Sans Arabic', sans-serif;
+  }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.page-transition {
+  animation: fadeUp 0.85s ease both;
+}

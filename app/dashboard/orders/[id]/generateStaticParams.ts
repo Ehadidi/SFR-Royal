@@ -1,0 +1,16 @@
+export async function generateStaticParams() {
+  return [
+    { id: '1234' },
+    { id: '1235' },
+    { id: '1236' },
+    { id: '1233' },
+    { id: '1237' },
+    { id: '1238' },
+    { id: '1232' },
+    { id: '1239' },
+    { id: '1240' },
+    { id: '1241' },
+    { id: '1231' },
+    { id: '1242' },
+  ];
+}

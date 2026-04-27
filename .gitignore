@@ -1,0 +1,29 @@
+# Nuxt dev/build outputs
+.data
+.next
+.nitro
+.cache
+.output
+.output.zip
+dist
+github
+
+# Node dependencies
+node_modules
+
+# Logs
+logs
+*.log
+
+# Misc
+.DS_Store
+.fleet
+.idea
+
+# Local env files
+.env
+.env.*
+!.env.example
+
+# Firebase credentials
+*-firebase-adminsdk-*.json
